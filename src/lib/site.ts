@@ -1,7 +1,7 @@
 import { routing, type AppLocale } from '@/i18n/routing';
 
 /** Canonical origin. Override with NEXT_PUBLIC_SITE_URL if the primary domain changes. */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://creedoflife.com').replace(/\/+$/, '');
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.creedoflife.com').replace(/\/+$/, '');
 
 export const AUTHOR = {
   name: 'Max Surnin',

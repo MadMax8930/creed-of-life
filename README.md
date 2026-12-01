@@ -29,7 +29,7 @@ npm run snapshot             # refresh the static content fallback (read-only)
 | --- | --- | --- |
 | `DATABASE_URL` | MongoDB Atlas connection string (database name in the path). Read-only use. | Yes for live content, at build time and at runtime (hourly revalidation). In Vercel, enable it for **Production and Preview**. Without it the static snapshot is served. |
 | `NEXT_PUBLIC_BUYMEACOFFEE_USERNAME` | Buy Me a Coffee button in the footer. Hidden if unset. | No |
-| `NEXT_PUBLIC_SITE_URL` | Canonical origin. Defaults to `https://creedoflife.com`. | No |
+| `NEXT_PUBLIC_SITE_URL` | Canonical origin. Defaults to `https://www.creedoflife.com`. | No |
 
 `NEXT_PUBLIC_PAYPAL_MERCHANT_ID` is no longer used (the PayPal button was replaced by a contact link to `enjoyoway@gmail.com`).
 
